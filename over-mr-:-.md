@@ -1,1 +1,0 @@
-hallo ik ben mr 😐 en ik ga.... hier zijn!
